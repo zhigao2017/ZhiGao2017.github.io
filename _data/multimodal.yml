@@ -1,5 +1,16 @@
 main:
 
+  - title: "LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing"
+    authors: Wei Wu, Yuwei Wu, Xiaomeng Fan, Mingyang Gao, Chunbai Wu, <strong>Zhi Gao</strong>, Che Sun
+    # conference_short: EMNLP 2026
+    # conference: Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong> Main Conference, 2026
+    pdf: https://arxiv.org/abs/2612.09853
+    # code: https://github.com/WeiWu2025/GranFact
+    image: ./assets/img/LinkEdit.jpg
+    # page: https://github.com/Liu-arch/Seeing-Through-Fog-Towards-Fog-Invariant-Action-Recognition
+    # notes: Post
+
+
   - title: "Bridging Modality Disconnect in Self-Reflection via Closed-Loop Visually Grounded Verification"
     authors: Haoyu Zhang, Yuwei Wu, Pengxiang Li, Xintong Zhang, <strong>Zhi Gao</strong>, Rui Gao, Mingyang Gao, Che Sun, Yunde Jia,
     conference_short: EMNLP 2026

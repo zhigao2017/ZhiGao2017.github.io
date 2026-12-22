@@ -1,5 +1,16 @@
 main:
 
+  - title: "AdaVDR: Adaptive Tool use and reflection for video deep research"
+    authors: Xintong Zhang, Xiaomeng Fan, Shilin Yan, Ekko He, Zicheng Liu, Zijian Zou, Guannan Zhang, Yuwei Wu, <strong>Zhi Gao</strong>, Hongwei Xue
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations<strong>(ICLR)</strong>, 2027
+    pdf: https://arxiv.org/abs/2608.25559
+    code: https://github.com/Accio-Lab/AdaVDR
+    image: ./assets/img/AdaVDR.jpg
+    page: https://accio-lab.github.io/AdaVDR/
+    # notes: Post
+
+
 
   - title: "Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification"
     authors: Chenrui Shi, Yuwei Wu, Yang Liu, Ruining Feng, Zirui Shang, Zhi Gao, Lifeng Fan, Che Sun
@@ -35,8 +46,8 @@ main:
 
   - title: "Enhancing Web Agents with a Hierarchical Memory Tree"
     authors: Yunteng Tan, <strong>Zhi Gao</strong>, Xinxiao Wu
-    # conference_short: ECCV 2026
-    # conference: European Conference on Computer Vision<strong>(ECCV)</strong>, 2026
+    conference_short: PR 2026
+    conference: Pattern Recognition, 2026
     pdf: https://arxiv.org/pdf/2603.07024
     # code: https://huggingface.co/datasets/L1007555652/osworld_env
     image: ./assets/img/hmt.jpg
@@ -64,6 +75,7 @@ main:
     image: ./assets/img/eccv_guide.jpg
     page: https://robogene-boost-vla.github.io/
     # notes: Post
+
 
   - title: "GUI KNOWLEDGE BENCH: REVEALING THE KNOWLEDGE GAP BEHIND VLM FAILURES IN GUI TASKS"
     authors: Chenrui Shi*, Zedong Yu*, <strong>Zhi Gao*</strong>, Ruining Feng, Enqi Liu, Yuwei Wu, Yunde Jia, Liuyu Xiang, Zhaofeng He, Qing Li

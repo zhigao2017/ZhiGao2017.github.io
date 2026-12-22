@@ -1,5 +1,16 @@
 main:
 
+  - title: "SEPARATING ANGULAR ALIGNMENT FROMRADIAL ORDERING IN HYPERBOLICVISION–LANGUAGE MODELS"
+    authors: Mingyang Gao, Yuwei Wu, Shiyu Luo, Wei Wu, Xiaomeng Fan, Qihao Lv, Haoyu Zhang, Rui Gao, Bingzhen Liu, <strong>Zhi Gao</strong>, Che Sun
+    # conference_short: ICLR 2026
+    # conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2026
+    pdf: https://arxiv.org/pdf/2610.32146
+    code: https://github.com/Gmy-bit/AURORA
+    image: ./assets/img/aurora.jpg
+    # page: https://mat-agent.github.io/
+    # notes: Post
+
+
   - title: "MODALITY ALIGNMENT ACROSS TREES ON HETEROGENEOUS HYPERBOLIC MANIFOLDS"
     authors: Wei Wu*, Xiaomeng Fan*, Yuwei Wu, <strong>Zhi Gao</strong><img src="/assets/img/email.png" width="16" />, Pengxiang Li, Yunde Jia<img src="/assets/img/email.png" width="16" />, Mehrtash Harandi
     conference_short: ICLR 2026
